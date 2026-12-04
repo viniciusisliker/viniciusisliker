@@ -83,7 +83,7 @@ const vinicius = {
 
 <p align="center">
   <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=viniciusisliker&theme=tokyonight" alt="Estatísticas do GitHub" />
-  <img height="180" src="https://streak-stats.demolab.com/?user=viniciusisliker&theme=tokyonight&hide_border=true" alt="Sequência de contribuições" />
+  <img height="180" src="./assets/streak.png" alt="Sequência de contribuições" />
 </p>
 
 <p align="center">
@@ -176,7 +176,7 @@ const vinicius = {
 ## 🐍 Contribution Snake
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/viniciusisliker/viniciusisliker/output/github-contribution-grid-snake-dark.svg" alt="Animação da cobra nas contribuições" />
+  <img src="./assets/snake-dark.svg" alt="Animação da cobra nas contribuições" />
 </p>
 
 <br />
