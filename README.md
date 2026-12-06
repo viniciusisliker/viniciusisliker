@@ -5,7 +5,7 @@
 
 <!-- TYPING ANIMATION -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3500&pause=1000&color=2563EB&center=true&vCenter=true&width=720&lines=Engenheiro+de+Intelig%C3%AAncia+Artificial;ERP%2C+Hub+e+PDV+da+Ligeirinho;Homologa%C3%A7%C3%A3o+de+TEF;Apps+na+Google+Play+e+na+Apple;Sistemas+e+solu%C3%A7%C3%B5es+com+IA" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3500&pause=1000&color=22D3EE&center=true&vCenter=true&width=720&lines=Engenheiro+de+Intelig%C3%AAncia+Artificial;ERP%2C+Hub+e+PDV+da+Ligeirinho;Homologa%C3%A7%C3%A3o+de+TEF;Apps+na+Google+Play+e+na+Apple;Sistemas+e+solu%C3%A7%C3%B5es+com+IA" alt="Typing SVG" />
 </p>
 
 <!-- SOCIAL -->
@@ -60,19 +60,10 @@ const vinicius = {
 
 ## 📊 GitHub Stats
 
-<p align="center">
-  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=viniciusisliker&theme=tokyonight" alt="Estatísticas do GitHub" />
-  <img height="180" src="./assets/streak.png" alt="Sequência de contribuições" />
-</p>
+Stats gerados com os repositórios do Vinícius, incluindo os privados e a org da Ligeirinho (ligeirinhobebidas), no lugar dos cards genéricos.
 
 <p align="center">
-  <img src="./assets/langs.png" alt="Linguagens no código: TypeScript 50%" width="680" />
-</p>
-
-### 📈 Atividade
-
-<p align="center">
-  <img src="./assets/activity.png" alt="Atividade no GitHub" width="100%" />
+  <img src="./assets/stats.png" alt="Stats próprios: 3.207 commits, 2.240 pull requests (2.192 merged). Linhas nas principais bases: +930.702 / -212.902. Destaques: ligeirinhohub (2.071 commits, 1.762 PRs) e ligeirinhosite (212 commits, 213 PRs). Linguagens: TypeScript 53,1%, PLpgSQL 16,0%, JavaScript 15,4%, CSS 10,7%." width="100%" />
 </p>
 
 <br />
